@@ -70,6 +70,8 @@
     { "source": "/enrico", "destination": "/enrico-fiore", "permanent": true },
     { "source": "/enrico.html", "destination": "/enrico-fiore", "permanent": true },
     { "source": "/giordano", "destination": "/giordano-tomasini", "permanent": true },
-    { "source": "/giordano.html", "destination": "/giordano-tomasini", "permanent": true }
+    { "source": "/giordano.html", "destination": "/giordano-tomasini", "permanent": true },
+    { "source": "/massimo-bocci", "destination": "/#team", "permanent": false },
+    { "source": "/massimo-bocci.html", "destination": "/#team", "permanent": false }
   ]
 }

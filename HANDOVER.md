@@ -193,6 +193,9 @@ Currently hidden (since 2026-07-29): Giordano Tomasini, Danilo Carolini,
 Giovanni Campodall'Orto — on `index.html`, six service pages, and `sitemap.xml`.
 Also hidden since 2026-11-19: Emanuele Rigo (at his request) — on `index.html` and `sitemap.xml`;
 Mario Famà moved up into his slot. His page `emanuele-rigo.html` is untouched but no longer linked.
+Also hidden since 2026-12-14: Massimo Bocci (removal requested) on `index.html`, `rcp-srl.html`, `sport-wealth.html`
+and `sitemap.xml`; Sport & Wealth intro now says "led by Denis Rondanini" and the contact CTA no longer CCs
+m.bocci. `/massimo-bocci` temporarily redirects to `/#team` in `vercel.json` (remove those two lines to restore).
 
 ### Updating the footer:
 The footer is duplicated in every HTML file. To change it, you must update it in **all** HTML files.
